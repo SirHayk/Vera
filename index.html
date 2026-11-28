@@ -48,9 +48,6 @@
     <symbol id="bat-ico" viewBox="0 0 64 28"><path fill="currentColor" d="M32 7L30 2L29 8C24 6 14 6 2 11C8 12 10 15 11 20C14 17 17 17 20 19C22 16 25 16 27 20C29 22 30 24 32 26C34 24 35 22 37 20C39 16 42 16 44 19C47 17 50 17 53 20C54 15 56 12 62 11C50 6 40 6 35 8L34 2Z"/></symbol>
   </svg>
 
-  <!-- Contenedor oculto donde YouTube carga el audio (no tocar) -->
-  <div class="yt-hidden" aria-hidden="true"><div id="yt-host"></div></div>
-
   <div class="page">
 
     <header class="topbar">
@@ -80,7 +77,7 @@
       </div>
 
       <!-- ============ iPOD ============
-           Las canciones se cambian en el script (lista TRACKS, busca "CANCIONES"). -->
+           Las canciones (archivos .mp3) se ponen en el script: lista TRACKS, busca "CANCIONES". -->
       <section class="ipod-wrap" aria-label="Reproductor de música">
         <div class="ipod" id="ipod">
 
@@ -194,12 +191,12 @@
         <div class="row">
           <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif1.gif" alt="Gif 1" onerror="this.style.display='none'"></button>
           <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif2.gif" alt="Gif 2" onerror="this.style.display='none'"></button>
-          <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif3.gif" alt="Gif 2" onerror="this.style.display='none'"></button>
-          <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif4.gif" alt="Gif 2" onerror="this.style.display='none'"></button>
-          <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif5.gif" alt="Gif 2" onerror="this.style.display='none'"></button>
-          <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif6.gif" alt="Gif 2" onerror="this.style.display='none'"></button>
-          <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif7.gif" alt="Gif 2" onerror="this.style.display='none'"></button>
-          <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif8.gif" alt="Gif 2" onerror="this.style.display='none'"></button>
+          <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif3.gif" alt="Gif 3" onerror="this.style.display='none'"></button>
+          <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif4.gif" alt="Gif 4" onerror="this.style.display='none'"></button>
+          <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif5.gif" alt="Gif 5" onerror="this.style.display='none'"></button>
+          <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif6.gif" alt="Gif 6" onerror="this.style.display='none'"></button>
+          <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif7.gif" alt="Gif 7" onerror="this.style.display='none'"></button>
+          <button class="item slot slot--photo slot--photo-fit" type="button"><img src="PhotoGif8.gif" alt="Gif 8" onerror="this.style.display='none'"></button>
         </div>
       </section>
 
@@ -221,43 +218,43 @@
         <div class="row row--friends">
           <a class="friend" href="https://xat.me/homalditesta" target="_blank" rel="noopener">
             <span class="slot slot--friend"><img src="Fabio.gif" alt="" onerror="this.style.display='none'"></span>
-            <span class="friend-name" data-text="Amistad 1">Fabio</span>
+            <span class="friend-name" data-text="Fabio">Fabio</span>
           </a>
           <a class="friend" href="https://xat.me/xDany81" target="_blank" rel="noopener">
             <span class="slot slot--friend"><img src="Daniele.gif" alt="" onerror="this.style.display='none'"></span>
-            <span class="friend-name" data-text="Amistad 2">Daniele</span>
+            <span class="friend-name" data-text="Daniele">Daniele</span>
           </a>
           <a class="friend" href="https://xat.me/xKaori2008" target="_blank" rel="noopener">
             <span class="slot slot--friend"><img src="Any.gif" alt="" onerror="this.style.display='none'"></span>
-            <span class="friend-name" data-text="Amistad 3">Any</span>
+            <span class="friend-name" data-text="Any">Any</span>
           </a>
           <a class="friend" href="https://xat.me/Ambra" target="_blank" rel="noopener">
             <span class="slot slot--friend"><img src="Amber.gif" alt="" onerror="this.style.display='none'"></span>
-            <span class="friend-name" data-text="Amistad 4">Amber</span>
+            <span class="friend-name" data-text="Amber">Amber</span>
           </a>
           <a class="friend" href="https://xat.me/JujuJujuJuju" target="_blank" rel="noopener">
             <span class="slot slot--friend"><img src="Juju.gif" alt="" onerror="this.style.display='none'"></span>
-            <span class="friend-name" data-text="Amistad 5">Juju</span>
+            <span class="friend-name" data-text="Juju">Juju</span>
           </a>
           <a class="friend" href="https://xat.me/Rize" target="_blank" rel="noopener">
             <span class="slot slot--friend"><img src="Rize.gif" alt="" onerror="this.style.display='none'"></span>
-            <span class="friend-name" data-text="Amistad 6">Rize</span>
+            <span class="friend-name" data-text="Rize">Rize</span>
           </a>
           <a class="friend" href="https://xat.me/Bastadduna" target="_blank" rel="noopener">
             <span class="slot slot--friend"><img src="Marisa.gif" alt="" onerror="this.style.display='none'"></span>
-            <span class="friend-name" data-text="Amistad 7">Marisa</span>
+            <span class="friend-name" data-text="Marisa">Marisa</span>
           </a>
           <a class="friend" href="https://xat.me/stephencurry30" target="_blank" rel="noopener">
             <span class="slot slot--friend"><img src="Aghetto.gif" alt="" onerror="this.style.display='none'"></span>
-            <span class="friend-name" data-text="Amistad 8">Aghetto</span>
+            <span class="friend-name" data-text="Aghetto">Aghetto</span>
           </a>
           <a class="friend" href="https://xat.me/Aapple" target="_blank" rel="noopener">
             <span class="slot slot--friend"><img src="Apple.gif" alt="" onerror="this.style.display='none'"></span>
-            <span class="friend-name" data-text="Amistad 8">Apple</span>
+            <span class="friend-name" data-text="Apple">Apple</span>
           </a>
           <a class="friend" href="https://xat.me/Alexspeed1607" target="_blank" rel="noopener">
             <span class="slot slot--friend"><img src="Alex.gif" alt="" onerror="this.style.display='none'"></span>
-            <span class="friend-name" data-text="Amistad 8">Alex</span>
+            <span class="friend-name" data-text="Alex">Alex</span>
           </a>
         </div>
       </section>
@@ -338,17 +335,18 @@
 
 
       /* =====================================================================
-         iPOD (el audio viene de YouTube, sin descargar nada)
+         iPOD (el audio son archivos .mp3 que pones tú)
          ===================================================================== */
 
       /* ---------- CANCIONES ----------
-         id     = lo que va después de "v=" en el enlace de YouTube
-         title  = nombre que sale en la pantallita (si lo dejas vacío, se usa el título del vídeo)
+         src    = ruta del archivo mp3 (por ejemplo, en una carpeta "music" junto a este index.html)
+         title  = nombre que sale en la pantallita (si lo dejas vacío, se usa el nombre del archivo)
          artist = línea de abajo (opcional)
-         La portada sale sola de la miniatura del vídeo. Puedes añadir más canciones. */
+         cover  = imagen de la portada: un enlace o un archivo tuyo (ahora son las miniaturas de YouTube).
+         Puedes añadir más canciones copiando una línea. */
       var TRACKS = [
-        { id: "qBmU_QDedzQ", title: "Never Too Late (feat. Liela Moss)", artist: "Beautiful Creatures Soundtrack" },
-        { id: "kU8OQ2PJbMU", title: "", artist: "" }
+        { src: "song1.mp3", title: "Never Too Late (feat. Liela Moss)", artist: "Beautiful Creatures Soundtrack", cover: "https://img.youtube.com/vi/qBmU_QDedzQ/mqdefault.jpg" },
+        { src: "song2.mp3", title: "Twilight Soundtrack-Eyes on Fire", artist: "LoserrxLa", cover: "https://img.youtube.com/vi/kU8OQ2PJbMU/mqdefault.jpg" }
       ];
 
       var AUTOPLAY = true;      /* true = suena al pulsar Enter; false = solo con el botón */
@@ -367,13 +365,21 @@
       var tLeft = document.getElementById("t-left");
       var playBtn = document.getElementById("btn-play");
 
-      var yt = null, ytReady = false;
+      var audio = new Audio();
+      audio.preload = "metadata";
+
       var current = 0, volume = START_VOLUME;
-      var wantPlay = false, userPaused = false, errStreak = 0, hudTimer = null;
+      var userPaused = false, errStreak = 0, hudTimer = null;
 
       function fmt(s) {
         s = Math.max(0, Math.floor(s || 0));
         return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2);
+      }
+
+      function nameFromFile(src) {
+        var f = (src || "").split("/").pop().replace(/\.[^.]+$/, "").replace(/[_-]+/g, " ");
+        try { f = decodeURIComponent(f); } catch (e) {}
+        return f || "Sin título";
       }
 
       function setTitle(text) {
@@ -396,19 +402,17 @@
         });
       }
 
-      function setCover(id) {
+      function setCover(url) {
+        if (!url) { coverImg.style.display = "none"; return; }
         coverImg.style.display = "";
-        coverImg.onerror = function () {
-          coverImg.onerror = function () { coverImg.style.display = "none"; };
-          coverImg.src = "https://img.youtube.com/vi/" + id + "/hqdefault.jpg";
-        };
-        coverImg.src = "https://img.youtube.com/vi/" + id + "/mqdefault.jpg";
+        coverImg.onerror = function () { coverImg.style.display = "none"; };
+        coverImg.src = url;
       }
 
       function showTrack(i) {
         current = i;
-        setCover(TRACKS[i].id);
-        setTitle(TRACKS[i].title || "Cargando…");
+        setCover(TRACKS[i].cover);
+        setTitle(TRACKS[i].title || nameFromFile(TRACKS[i].src));
         artistEl.textContent = TRACKS[i].artist || "";
         countEl.textContent = (i + 1) + " of " + TRACKS.length;
         barFill.style.width = "0%";
@@ -421,24 +425,27 @@
         playBtn.setAttribute("aria-label", on ? "Pausar" : "Reproducir");
       }
 
+      function playAudio() {
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () { /* el navegador exige un clic antes de sonar */ });
+      }
+
       function go(i, play) {
         i = (i + TRACKS.length) % TRACKS.length;
         showTrack(i);
-        if (!ytReady) { wantPlay = play; return; }
-        if (play) yt.loadVideoById(TRACKS[i].id); else yt.cueVideoById(TRACKS[i].id);
+        audio.src = TRACKS[i].src;
+        if (play) playAudio();
       }
 
       function toggle() {
-        if (!ytReady) { wantPlay = !wantPlay; userPaused = !wantPlay; return; }
-        var st = yt.getPlayerState();
-        if (st === 1 || st === 3) { userPaused = true; yt.pauseVideo(); }
-        else { userPaused = false; yt.playVideo(); }
+        if (audio.paused) { userPaused = false; playAudio(); }
+        else { userPaused = true; audio.pause(); }
       }
 
       function setVolume(v, showHud) {
         volume = Math.max(0, Math.min(100, v));
         volFill.style.width = volume + "%";
-        if (ytReady) yt.setVolume(volume);
+        audio.volume = volume / 100;
         if (showHud) {
           lcd.classList.add("show-vol");
           clearTimeout(hudTimer);
@@ -446,27 +453,30 @@
         }
       }
 
-      function syncTitleFromYouTube() {
-        if (!ytReady || TRACKS[current].title) return;
-        var d = yt.getVideoData ? yt.getVideoData() : null;
-        if (d && d.title && d.video_id === TRACKS[current].id) {
-          TRACKS[current].title = d.title;
-          if (!TRACKS[current].artist && d.author) { TRACKS[current].artist = d.author; artistEl.textContent = d.author; }
-          setTitle(d.title);
+      /* Eventos del audio */
+      audio.addEventListener("play", function () { setPlaying(true); });
+      audio.addEventListener("pause", function () { setPlaying(false); });
+      audio.addEventListener("playing", function () { errStreak = 0; });
+      audio.addEventListener("ended", function () { go(current + 1, true); });
+      audio.addEventListener("timeupdate", updateProgress);
+      audio.addEventListener("loadedmetadata", updateProgress);
+      audio.addEventListener("error", function () {
+        errStreak++;
+        setPlaying(false);
+        setTitle("No se encuentra el archivo: " + TRACKS[current].src);
+        if (TRACKS.length > 1 && errStreak < TRACKS.length) {
+          setTimeout(function () { go(current + 1, true); }, 2200);
         }
-      }
+      });
 
-      /* Progreso */
-      setInterval(function () {
-        if (!ytReady || !yt.getDuration) return;
-        var dur = yt.getDuration() || 0, cur = yt.getCurrentTime() || 0;
-        if (dur > 0) {
+      function updateProgress() {
+        var dur = audio.duration, cur = audio.currentTime || 0;
+        if (dur && isFinite(dur)) {
           barFill.style.width = Math.min(100, cur / dur * 100) + "%";
           tCur.textContent = fmt(cur);
           tLeft.textContent = "-" + fmt(dur - cur);
         }
-        syncTitleFromYouTube();
-      }, 250);
+      }
 
       /* Botones */
       playBtn.addEventListener("click", toggle);
@@ -496,46 +506,8 @@
       }, { passive: false });
 
       showTrack(0);
+      audio.src = TRACKS[0].src;
       setVolume(volume, false);
-
-      /* Carga del reproductor de YouTube */
-      window.onYouTubeIframeAPIReady = function () {
-        var vars = { playsinline: 1, controls: 0, disablekb: 1, rel: 0, modestbranding: 1 };
-        if (/^https?:$/.test(location.protocol)) vars.origin = location.origin;
-
-        yt = new YT.Player("yt-host", {
-          width: "200", height: "200",
-          videoId: TRACKS[0].id,
-          playerVars: vars,
-          events: {
-            onReady: function () {
-              ytReady = true;
-              yt.setVolume(volume);
-              if (wantPlay && !userPaused) yt.playVideo();
-              syncTitleFromYouTube();
-            },
-            onStateChange: function (e) {
-              if (e.data === 1) { setPlaying(true); errStreak = 0; syncTitleFromYouTube(); }
-              else if (e.data === 2) { setPlaying(false); }
-              else if (e.data === 0) { go(current + 1, true); }
-              else if (e.data === 5) { syncTitleFromYouTube(); }
-            },
-            onError: function () {
-              errStreak++;
-              setPlaying(false);
-              setTitle("No se puede reproducir este vídeo aquí");
-              if (TRACKS.length > 1 && errStreak < TRACKS.length) {
-                setTimeout(function () { go(current + 1, true); }, 1800);
-              }
-            }
-          }
-        });
-      };
-
-      var ytScript = document.createElement("script");
-      ytScript.src = "https://www.youtube.com/iframe_api";
-      ytScript.onerror = function () { setTitle("No se pudo cargar el audio"); };
-      document.head.appendChild(ytScript);
 
       /* ---------- MÚSICA AUTOMÁTICA ----------
          Los navegadores solo dejan sonar tras un clic, así que empieza con el primer gesto. */
@@ -546,8 +518,8 @@
       function firstGesture(e) {
         if (e.target && e.target.closest && e.target.closest("#ipod")) { stopWaiting(); return; }
         if (userPaused) { stopWaiting(); return; }
-        wantPlay = true;
-        if (ytReady) { yt.playVideo(); stopWaiting(); }
+        if (audio.paused) playAudio();
+        stopWaiting();
       }
       if (AUTOPLAY) startEvents.forEach(function (ev) { document.addEventListener(ev, firstGesture, true); });
 
@@ -560,10 +532,7 @@
           entrance.classList.add("is-hidden");
           document.body.classList.remove("locked");
           setTimeout(function () { entrance.hidden = true; }, 850);
-          if (AUTOPLAY && !userPaused) {
-            wantPlay = true;
-            if (ytReady) yt.playVideo();
-          }
+          if (AUTOPLAY && !userPaused && audio.paused) playAudio();
         });
         enterBtn.focus();
       } else {
@@ -1181,13 +1150,6 @@
 
     .ipod :focus-visible { outline-color: #b3143f; }
 
-    /* Contenedor del audio de YouTube (fuera de pantalla) */
-    .yt-hidden {
-      position: fixed; left: -400px; bottom: 0;
-      width: 200px; height: 200px;
-      opacity: 0; pointer-events: none;
-    }
-
     /* ============ TABS ============ */
     .tabs {
       display: flex; gap: 4px; padding: 6px; margin-bottom: 24px;
@@ -1257,7 +1219,7 @@
     .slot img { position: absolute; inset: 0; width: 80%; height: 80%; object-fit: cover; }
     .portrait img { width: 100%; height: 100%; object-fit: cover; }
 
-    .row { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
+    .row { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 24px; }
 
     .item { cursor: zoom-in; transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
 
@@ -1337,23 +1299,33 @@
     /* ============ PHOTOS / BOOKS ============ */
     .slot--photo { width: 200px; height: 200px; }
 
-    /* Estos cuadros se ajustan al tamaño original de cada GIF */
+    .slot--book  { width: 200px; height: 300px; }
+
+    /* BOOKS: todas las portadas con el mismo tamaño rectangular (200x300); la imagen se recorta para llenar el cuadro.
+       Si prefieres verla entera (con bandas vacías), cambia "cover" por "contain". */
+    .slot--book img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* PHOTOS: cada cuadro se ajusta al tamaño original de su GIF (sin estirarse a la altura de los demás) */
     .slot--photo-fit {
       width: auto;
       height: auto;
+      max-width: 100%;
       display: inline-block;
       aspect-ratio: auto;
     }
 
     .slot--photo-fit img {
       position: static;
+      display: block;
       width: auto;
       height: auto;
       max-width: 100%;
       object-fit: contain;
       aspect-ratio: auto;
     }
-    .slot--book  { width: 200px; height: 300px; }
+
+    /* Si un GIF aún no existe, se ve un cuadro vacío de tamaño normal */
+    .slot--photo-fit:has(img[style*="none"]) { width: 200px; height: 200px; }
 
     /* ============ FRIENDS ============ */
     /* 5 amistades por fila: las siguientes bajan solas a la fila de abajo */
@@ -1371,12 +1343,24 @@
       text-decoration: none;
     }
 
+    /* El cuadro se ajusta al tamaño de cada imagen (80x80). Si falta la imagen, se ve un cuadro vacío de 80x80 */
     .slot--friend {
-      width: 60px; height: 60px;
+      width: auto; height: auto;
+      display: inline-block;
       border-radius: 12px;
-      background-size: 20px;
+      background-size: 24px;
       transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
     }
+
+    .slot--friend img {
+      position: static;
+      display: block;
+      width: auto; height: auto;
+      max-width: 100%;
+      object-fit: contain;
+    }
+
+    .slot--friend:has(img[style*="none"]) { width: 80px; height: 80px; }
 
     .friend:hover .slot--friend,
     .friend:focus-visible .slot--friend {
@@ -1479,7 +1463,8 @@
       .brand { font-size: 2.5rem; }
       .row { gap: 14px; }
       .slot--photo { width: calc(50% - 7px); height: auto; aspect-ratio: 1; }
-      .slot--photo-fit { width: auto; height: auto; aspect-ratio: auto; }
+      .slot--photo-fit { width: auto; height: auto; max-width: 100%; aspect-ratio: auto; }
+      .slot--photo-fit:has(img[style*="none"]) { width: calc(50% - 7px); height: auto; aspect-ratio: 1; }
       .slot--book  { width: calc(50% - 7px); height: auto; aspect-ratio: 2 / 3; }
       .tab { padding: 12px 14px; letter-spacing: .12em; }
       .row--friends { --fw: 96px; --fg: 12px; max-width: 100%; }
